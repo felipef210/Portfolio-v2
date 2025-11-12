@@ -83,6 +83,10 @@
     .card {
         flex: 1 1 calc(50% - 30px);
     }
+
+    .card__texto {
+        font-size: 1rem;
+    }
 }
 
 @media screen and (max-width: 640px) {
