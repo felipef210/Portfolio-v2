@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Felipe Miranda</title>
+        <link rel="stylesheet" href="css/styles.css">
+        <link rel="icon" href="assets/f.png" type="image/x-icon">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+
+    <body>
+        <header class="cabecalho">
+            <h2 class="cabecalho__logo-texto"><a class="logo-link" href="#inicio">&#60;Felipe <span class="logo-texto__destaque">Miranda/&#62;</span></a></h2>
+
+            <nav class="cabecalho__nav">
+                <ul class="nav__lista">
+                    <li class="nav__lista-item"><a href="#inicio" class="nav__lista-link">Início</a></li>
+                    <li class="nav__lista-item"><a href="#tecnologias" class="nav__lista-link">Tecnologias</a></li>
+                    <li class="nav__lista-item"><a href="#projetos" class="nav__lista-link">Projetos</a></li>
+                    <li class="nav__lista-item"><a href="#contatos" class="nav__lista-link">Contatos</a></li>
+                </ul>
+            </nav>
+            
+            <span class="botao-hamburguer">
+                <i class="fa-solid fa-bars"></i>
+            </span>
+
+            <nav class="cabecalho__nav-mobile">
+                <span class="btn-fechar-menu">X</span>
+                <ul class="nav-mobile__lista">
+                    <li class="nav-mobile__item"><i class="fa-solid fa-house"></i><a href="#" class="nav-mobile__link">Início</a></li>
+                    <li class="nav-mobile__item"><i class="fa-solid fa-computer"></i><a href="#tecnologias" class="nav-mobile__link">Tecnologias</a></li>
+                    <li class="nav-mobile__item"><i class="fa-solid fa-diagram-project"></i><a href="#projetos" class="nav-mobile__link">Projetos</a></li>
+                    <li class="nav-mobile__item"><i class="fa-solid fa-phone"></i><a href="#rodape" class="nav-mobile__link">Contatos</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main data-aos="fade-up" data-aos-duration="1000">
+            <section class="inicio" id="inicio">
+                <div class="inicio__texto">
+                    <h1 class="inicio__titulo">Desenvolvedor <br><span class="inicio__titulo-destaque">Full-Stack</span></h1>
+                    
+                    <p class="inicio__paragrafo">Olá, seja muito bem vindo ao meu portfólio!</p>
+
+                    <p class="inicio__paragrafo">
+                        Meu nome é Felipe, tenho 23 anos e sou formado em Engenharia da Computação na Unisanta. Atuei como desenvolvedor Fullstack na <a target="_blank" href="https://mosten.com/" class="mosten">Mosten</a> utilizando tecnologias como <span class="angular">Angular</span> e <span class="dotnet">.NET</span>.
+                        No momento busco novas oportunidades para crescer profissionalmente e aprimorar meus conhecimentos na área de desenvolvimento de software.
+                    </p>
+
+                    <p class="inicio__paragrafo">
+                        No meu tempo de livre eu gosto de tocar guitarra, praticar musculação, jogar futebol e vídeo-games.
+                    </p>
+                </div>
+
+                <img id="foto" src="assets/eu.jpg" alt="Foto do Felipe com a camisa da Mosten" class="inicio__imagem">
+            </section>
+
+            <section class="tecnologias" id="tecnologias" data-aos="fade-right" data-aos-duration="800">
+                <h2 class="tecnologias__titulo">Tecnologias</h2>
+
+                <picture class="tecnologias__imagens">
+                    <div>
+                        <img src="assets/Angular_logo.png" alt="Logo angular framework" class="tecnologias__imagem"/>
+                        <h3 class="tech">Angular</h3>
+                    </div>
+
+                    <div>
+                        <img src="assets/dotnet.png" alt="Logo .NET" class="tecnologias__imagem"/>
+                        <h3 class="tech">.NET</h3>
+                    </div>
+
+                    <div>
+                        <img src="assets/typescript-icon.png" alt="Logo typescript" class="tecnologias__imagem"/>
+                        <h3 class="tech">Typescript</h3>
+                    </div>
+
+                    <div>
+                        <img src="assets/sass.png" alt="Logo SASS" class="tecnologias__imagem"/>
+                        <h3 class="tech">Sass</h3>
+                    </div>
+                </picture>
+
+                <picture class="tecnologias__imagens">
+                    <div>
+                        <img src="assets/Postgresql.png" alt="Logo PostgreSQL" class="tecnologias__imagem"/>
+                        <h3 class="tech">PostgreSQL</h3>
+                    </div>
+
+                    <div>
+                        <img src="assets/git.png" alt="Logo git" class="tecnologias__imagem"/>
+                        <h3 class="tech">Git</h3>
+                    </div>
+
+                    <div>
+                        <img src="assets/mage--github.png" alt="Logo figma" class="tecnologias__imagem"/>
+                        <h3 class="tech">Github</h3>
+                    </div>
+
+                    <div>
+                        <img src="assets/figma.png" alt="Logo PostgreSQL" class="tecnologias__imagem"/>
+                        <h3 class="tech">Figma</h3>
+                    </div>
+                </picture>
+            </section> 
+
+            <section class="projetos" id="projetos" data-aos="fade-left" data-aos-duration="800">
+                <h2 class="projetos__titulo">Projetos</h2>
+
+                <div class="projetos__cards">
+                    <div class="card">
+                        <img src="assets/lolomakeup.png" alt="Loloagendamentos" class="card__imagem"></img>
+    
+                        <div class="card__conteudo">
+                            <div class="card__texto">
+                                <h4 class="card__titulo">Lolomakeup</h4>
+                                <p>
+                                    Sistema de agendamentos de serviços de maquiagem, sobrancelha e penteados, com funcionalidades de cadastro, login, agendamento e gerenciamento de serviços.
+                                </p>
+                            </div>
+        
+                            <ul class="card__ancoras">
+                                <li><a href="https://github.com/felipef210/Agendamentos" class="ancoras__link" target="_blank">Github</a></li>
+                                <li><a href="https://agendamentos-app-iota.vercel.app" class="ancoras__link" target="_blank">Deploy</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/SistemaComun.png" alt="Frequência" class="card__imagem"></img>
+    
+                        <div class="card__conteudo">
+                            <div class="card__texto">
+                                <h4 class="card__titulo">Medidor de sinal</h4>
+                                <p>
+                                    Calculadora de relação Sinal/Ruído, onde o usuário pode inserir o valor em qualquer unidade disponibilizada e o sistema realizará a conversão para a unidade padrão (dBm).
+                                </p>
+                            </div>
+        
+                            <ul class="card__ancoras">
+                                <li><a href="https://github.com/felipef210/conversor-de-sinal" class="ancoras__link" target="_blank">Github</a></li>
+                                <li><a href="https://felipef210.github.io/conversor-de-sinal/" class="ancoras__link" target="_blank">Deploy</a></li>
+                            </ul>
+                        </div>
+                    </div>
+    
+                    <div class="card">
+                        <img src="assets/halloween.jpg" alt="Vick count" class="card__imagem"></img>
+                        
+                        <div class="card__conteudo">
+                            <div class="card__texto">
+                                <h4 class="card__titulo">Vick count</h4>
+                                <p>
+                                    Jogo infantil com o objetivo de estimular crianças a habilidade de contar objetos, exibindo dois objetos diferentes em quantidades aleatórias e incrementando a pontuação a cada resposta correta.
+                                </p>
+                            </div>
+        
+                            <ul class="card__ancoras">
+                                <li><a href="https://github.com/felipef210/jogo-infantil" class="ancoras__link" target="_blank">Github</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contatos" id="contatos" data-aos="fade-right" data-aos-duration="800">
+                <h2 class="contatos__titulo">Contatos</h2>
+
+                <ul class="lista__contatos">
+                    <li class="contato__item"><a target="_blank" href="https://www.linkedin.com/in/felipe-m-945a6a116"><img src="assets/linkedin.png" alt="Logo do linkedin" class="contatos__logo" data-hover="assets/linkedin-colorido.png"/></a></li>
+                    <li class="contato__item"><a target="_blank" href="https://github.com/felipef210"><img src="assets/github.png" alt="Logo do github" class="contatos__logo" data-hover="assets/github-colorido.png"/></a></li>
+                    <li class="contato__item"><a target="_blank" href="https://api.whatsapp.com/send?phone=5513991723849"><img src="assets/whatsapp.png" alt="Logo do whatsapp" class="contatos__logo" data-hover="assets/whatsapp-colorido.png"/></a></li>
+                    <li class="contato__item"><a href="#"><img src="assets/instagram.png" alt="Logo do instagram" class="contatos__logo" data-hover="assets/instagram-colorido.png"/></a></li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="rodape" id="rodape">
+            <div class="rodape__secao1">
+                <h2 class="rodape__logo-texto"><a class="logo-link" href="#inicio">&#60;Felipe <span class="logo-texto__destaque">Miranda/&#62;</span></a></h2>
+
+                <ul class="rodape__contatos">
+                    <li class="rodape__item"><a href="https://www.linkedin.com/in/felipe-m-945a6a116" target="_blank"><img class="rodape__item-imagem" src="assets/linkedin.png" alt="Logo do linkedin" class="contatos__logo" data-hover="assets/linkedin-colorido.png"/></a></li>
+                    <li class="rodape__item"><a href="https://github.com/felipef210" target="_blank"><img class="rodape__item-imagem" src="assets/github.png" alt="Logo do github" class="contatos__logo" data-hover="assets/github-colorido.png"/></a></li>
+                    <li class="rodape__item"><a href="https://api.whatsapp.com/send?phone=5513991723849" target="_blank"><img class="rodape__item-imagem" src="assets/whatsapp.png" alt="Logo do whatsapp" class="contatos__logo" data-hover="assets/whatsapp-colorido.png"/></a></li>
+                    <li class="rodape__item"><a href="#" target="_blank"><img class="rodape__item-imagem" src="assets/instagram.png" alt="Logo do instagram" class="contatos__logo" data-hover="assets/instagram-colorido.png"/></a></li>
+                </ul>
+            </div>
+
+            <h3>Todos os direitos reservados &copy; 2025</h3>
+        </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    </body>
+</html>

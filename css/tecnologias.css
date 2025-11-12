@@ -1,0 +1,44 @@
+.tecnologias {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.tecnologias__titulo {
+    font-size: 28px;
+}
+
+.tecnologias__imagens {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 2rem;
+}
+
+.tecnologias__imagens div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.tecnologias__imagem {
+    width: 5rem;
+    transition: scale .5s ease;
+    cursor: pointer;
+}
+
+.tecnologias__imagem:hover {
+    scale: 1.1;
+}
+
+@media screen and (max-width: 1024px) {
+    .tecnologias__imagem {
+        width: 2.8rem;
+    }
+
+    .tech {
+        font-size: 14px;
+    }
+}
+

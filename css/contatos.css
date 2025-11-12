@@ -1,0 +1,33 @@
+.contatos {
+    margin-top: 2rem;
+    text-align: center;
+    margin-bottom: -3rem;
+}
+
+.lista__contatos {
+    margin-top: 2rem;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contato__item {
+    transition: scale .3s ease;
+}
+
+.contato__item:hover {
+    scale: 1.1;
+}
+
+.contatos__logo {
+     width: 80px;
+     height: 80px;
+     transition: opacity .3s ease;
+} 
+
+@media screen and (max-width: 1024px) {
+    .contatos {
+        display: none;
+    }
+}
