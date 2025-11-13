@@ -65,12 +65,28 @@
     color: var(--cor-primaria);
     background-color: #760f99;
     padding: .3rem 1.5rem;
-    border-radius: .3rem;
+    border-radius: .8rem;
     transition: background-color .3s ease;
+    text-transform: uppercase;
+    padding-left: 2rem;
 }
 
 .ancoras__link:hover {
     background-color: #610d7e;
+}
+
+.ancoras__link__icone {
+    background-size: 1.2rem;
+    background-repeat: no-repeat;
+    background-position: 10% center;
+}
+
+.ancoras__link__icone-github {
+    background-image: url('../assets/github-branco.png');
+}
+
+.ancoras__link__icone-nuvem {
+    background-image: url('../assets/nuvem.png');
 }
 
 @media screen and (max-width: 1024px) {
