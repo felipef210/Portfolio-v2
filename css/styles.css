@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 @import url('nav.css');
 @import url('inicio.css');
+@import url('experiencias.css');
 @import url('tecnologias.css');
 @import url('projetos.css');
 @import url('contatos.css');
@@ -13,6 +14,7 @@
     --cor-menu: #1B1B1B;
     --cor-fonte-angular: #F43030;
     --cor-fonte-mosten: #CB6BF3;
+    --cor-fonte-postgree: #2479bb;
     --cor-fonte-rodape: #79878C;
     --fonte: 'Inter', sans-serif;
     --botao-modo: #D9D9D9;

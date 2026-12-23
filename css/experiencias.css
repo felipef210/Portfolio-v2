@@ -1,0 +1,31 @@
+.experiencias {
+    max-width: 900px;
+    margin: 2rem auto;
+}
+
+.experiencias__titulo {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.experiencias__item {
+    margin-bottom: 1.5rem;
+    padding-left: 1rem;
+    border-left: 3px solid var(--cor-secundaria);
+    line-height: 1.5;
+}
+
+.experiencias__periodo {
+    margin: .25rem 0 .5rem;
+    color: var(--cor-fonte-mosten);
+}
+
+.mosten {
+    color: var(--cor-fonte-mosten);
+    text-decoration: none;
+}
+
+.ekan {
+    color: var(--cor-fonte-angular);
+    text-decoration: none;
+}

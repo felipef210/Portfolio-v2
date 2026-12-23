@@ -31,11 +31,6 @@
     box-shadow: 0 0 20px var(--cor-secundaria)
 }
 
-.mosten {
-    color: var(--cor-fonte-mosten);
-    text-decoration: none;
-}
-
 .angular {
     color: var(--cor-fonte-angular);
 }
@@ -44,7 +39,11 @@
     color: var(--cor-secundaria);
 }
 
-.mosten, .angular, .dotnet {
+.postgree {
+    color: var(--cor-fonte-postgree)
+}
+
+.mosten, .angular, .dotnet, .postgree {
     font-weight: bold;
 }
 
